@@ -1,0 +1,1214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visual Grammar Master - Modal Verbs Edition</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        warmBg: '#FAF7F2',
+                        cardBg: '#FFFFFF',
+                        primarySlate: '#2D3748',
+                        accentIndigo: '#5A5278',
+                        accentSage: '#4A7C59',
+                        accentTerracotta: '#C86D51',
+                        accentAmber: '#D97706',
+                        accentSky: '#3B82F6',
+                        beigeBorder: '#E6E1DA',
+                        lightHighlight: '#F3EFE6'
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        heading: ['Space Grotesk', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #FAF7F2;
+            color: #2D3748;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #F3EFE6;
+            border-radius: 8px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #C5BCAC;
+            border-radius: 8px;
+        }
+        .perspective-1000 {
+            perspective: 1000px;
+        }
+        .transform-style-3d {
+            transform-style: preserve-3d;
+        }
+        .backface-hidden {
+            backface-visibility: hidden;
+        }
+        .rotate-y-180 {
+            transform: rotateY(180deg);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col custom-scrollbar">
+
+    <!-- Navigation Header -->
+    <header class="sticky top-0 z-50 bg-[#FAF7F2]/90 backdrop-blur-md border-b border-beigeBorder px-4 lg:px-8 py-3 transition-all shadow-sm">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-3">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 rounded-xl bg-accentIndigo text-white flex items-center justify-center font-bold text-xl shadow-md">
+                    <i class="fa-solid fa-shapes"></i>
+                </div>
+                <div>
+                    <h1 class="text-xl font-bold font-heading text-primarySlate tracking-tight flex items-center gap-2">
+                        Visual Grammar Blueprint 
+                        <span class="text-xs bg-accentSage/15 text-accentSage border border-accentSage/30 font-semibold px-2 py-0.5 rounded-full uppercase">100% Complete</span>
+                    </h1>
+                    <p class="text-xs text-gray-500 font-medium">Modal Verbs: Native Logic & Active Recall for Visual Learners</p>
+                </div>
+            </div>
+
+            <!-- Tab Buttons -->
+            <div class="flex items-center space-x-1 sm:space-x-2 bg-lightHighlight p-1 rounded-xl border border-beigeBorder text-xs sm:text-sm font-semibold overflow-x-auto w-full md:w-auto">
+                <button onclick="switchTab('study')" id="tab-btn-study" class="nav-tab active px-3 sm:px-4 py-2 rounded-lg transition-all duration-200 flex items-center space-x-2 whitespace-nowrap bg-white text-accentIndigo shadow-sm">
+                    <i class="fa-solid fa-book-open"></i>
+                    <span>Visual Study Deck</span>
+                </button>
+                <button onclick="switchTab('recall')" id="tab-btn-recall" class="nav-tab px-3 sm:px-4 py-2 rounded-lg transition-all duration-200 flex items-center space-x-2 whitespace-nowrap text-gray-600 hover:text-primarySlate">
+                    <i class="fa-solid fa-brain"></i>
+                    <span>Active Recall Studio</span>
+                </button>
+                <button onclick="switchTab('flowchart')" id="tab-btn-flowchart" class="nav-tab px-3 sm:px-4 py-2 rounded-lg transition-all duration-200 flex items-center space-x-2 whitespace-nowrap text-gray-600 hover:text-primarySlate">
+                    <i class="fa-solid fa-diagram-project"></i>
+                    <span>Decision Map</span>
+                </button>
+                <button onclick="switchTab('notes')" id="tab-btn-notes" class="nav-tab px-3 sm:px-4 py-2 rounded-lg transition-all duration-200 flex items-center space-x-2 whitespace-nowrap text-gray-600 hover:text-primarySlate">
+                    <i class="fa-solid fa-pen-to-square"></i>
+                    <span>My Notes Hub</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="flex-1 max-w-7xl w-full mx-auto p-4 md:p-6 lg:p-8">
+
+        <!-- TAB 1: VISUAL STUDY DECK -->
+        <div id="tab-study" class="tab-content space-y-8">
+
+            <!-- Banner / Hero Core Concept -->
+            <div class="bg-white rounded-2xl p-6 md:p-8 border border-beigeBorder shadow-sm relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-accentIndigo/5 rounded-full blur-3xl -z-0 pointer-events-none"></div>
+                <div class="relative z-10">
+                    <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-accentIndigo bg-accentIndigo/10 px-3 py-1 rounded-full mb-3">
+                        <i class="fa-solid fa-compass"></i> Modal Verbs Overview & Fundamental Logic
+                    </div>
+                    <h2 class="text-2xl md:text-3xl font-extrabold font-heading text-primarySlate mb-3">
+                        English Modal Verbs Blueprint
+                    </h2>
+                    <p class="text-gray-600 leading-relaxed text-sm md:text-base max-w-4xl">
+                        Modal verbs (<span class="font-bold text-accentIndigo">can, could, may, might, must, will, would, shall, should, ought to, need</span>) are auxiliary verbs that express speaker mindset regarding <span class="bg-amber-100 font-medium text-amber-900 px-1 rounded">Ability</span>, <span class="bg-emerald-100 font-medium text-emerald-900 px-1 rounded">Possibility</span>, or <span class="bg-purple-100 font-medium text-purple-900 px-1 rounded">Necessity</span>.
+                    </p>
+
+                    <!-- Native Logic Visual Cards Grid -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-6">
+                        <div class="bg-lightHighlight/60 p-4 rounded-xl border border-beigeBorder">
+                            <div class="flex items-center gap-2 text-accentSage font-bold text-sm mb-2">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span>Invariant Form Rule</span>
+                            </div>
+                            <p class="text-xs md:text-sm text-gray-700">
+                                Modals are <span class="font-semibold underline text-primarySlate">always followed by base infinitive without "to"</span> and their form never changes regardless of subject (no <i>-s</i>, no <i>-ed</i>).
+                            </p>
+                            <div class="mt-3 flex flex-wrap gap-2 text-xs font-mono">
+                                <span class="bg-emerald-50 text-emerald-800 border border-emerald-200 px-2 py-1 rounded">✓ He could speak French</span>
+                                <span class="bg-red-50 text-red-800 border border-red-200 px-2 py-1 rounded line-through">✗ He coulds speak</span>
+                            </div>
+                        </div>
+
+                        <div class="bg-lightHighlight/60 p-4 rounded-xl border border-beigeBorder">
+                            <div class="flex items-center gap-2 text-accentTerracotta font-bold text-sm mb-2">
+                                <i class="fa-solid fa-shield-halved"></i>
+                                <span>No Auxiliary Combination</span>
+                            </div>
+                            <p class="text-xs md:text-sm text-gray-700">
+                                Do NOT use <i>do / did</i> to form questions or negatives with modals. Modals act as their own auxiliaries.
+                            </p>
+                            <div class="mt-3 flex flex-wrap gap-2 text-xs font-mono">
+                                <span class="bg-emerald-50 text-emerald-800 border border-emerald-200 px-2 py-1 rounded">✓ Could you speak French?</span>
+                                <span class="bg-red-50 text-red-800 border border-red-200 px-2 py-1 rounded line-through">✗ Did you could speak?</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECTION 1: ABILITY -->
+            <section class="bg-white rounded-2xl p-6 md:p-8 border border-beigeBorder shadow-sm space-y-6">
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-beigeBorder pb-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-8 h-8 rounded-lg bg-accentSage text-white flex items-center justify-center font-bold">1</div>
+                        <h3 class="text-xl md:text-2xl font-bold font-heading text-primarySlate">Ability</h3>
+                    </div>
+                    <span class="text-xs font-semibold px-3 py-1 bg-accentSage/10 text-accentSage rounded-full border border-accentSage/30">
+                        <i class="fa-solid fa-bolt mr-1"></i> English Label: Physical & Mental Capacity
+                    </span>
+                </div>
+
+                <!-- Native Logic Explanation Callout -->
+                <div class="bg-[#F4F8F5] border-l-4 border-accentSage p-4 rounded-r-xl">
+                    <h4 class="text-sm font-bold text-accentSage flex items-center gap-2 mb-1">
+                        <i class="fa-solid fa-lightbulb"></i> Native Logic Insight: General Capacity vs. Specific Accomplishment
+                    </h4>
+                    <p class="text-xs md:text-sm text-gray-700 leading-relaxed">
+                        To native English speakers, <span class="font-bold text-accentSage">could</span> represents a background state or passive skill (like knowing how to swim or speak a language). However, when talking about <span class="font-bold text-accentTerracotta">a specific single event in the past where someone struggled and succeeded</span>, native speakers instinctively use <span class="font-bold text-accentSage">was/were able to</span> or <span class="font-bold text-accentSage">managed to</span> because it highlights overcome effort!
+                    </p>
+                </div>
+
+                <!-- Ability Tense Matrix Table -->
+                <div class="overflow-x-auto rounded-xl border border-beigeBorder">
+                    <table class="w-full text-left text-xs md:text-sm">
+                        <thead class="bg-lightHighlight text-primarySlate uppercase text-[11px] font-bold tracking-wider">
+                            <tr>
+                                <th class="p-3 border-b border-beigeBorder">Tense Category</th>
+                                <th class="p-3 border-b border-beigeBorder">Grammar Structures</th>
+                                <th class="p-3 border-b border-beigeBorder">Example Sentence</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-beigeBorder text-gray-700">
+                            <tr class="hover:bg-lightHighlight/30 transition-colors">
+                                <td class="p-3 font-bold text-accentIndigo">Present</td>
+                                <td class="p-3 font-mono font-medium">can, can't, be able to, manage to</td>
+                                <td class="p-3 italic">I <span class="text-accentTerracotta font-semibold">can't</span> swim.</td>
+                            </tr>
+                            <tr class="hover:bg-lightHighlight/30 transition-colors">
+                                <td class="p-3 font-bold text-accentIndigo">Past</td>
+                                <td class="p-3 font-mono font-medium">could, couldn't, be able to, manage to</td>
+                                <td class="p-3 italic">They <span class="text-accentSage font-semibold">weren't able to</span> find out his name.</td>
+                            </tr>
+                            <tr class="hover:bg-lightHighlight/30 transition-colors">
+                                <td class="p-3 font-bold text-accentIndigo">Perfect</td>
+                                <td class="p-3 font-mono font-medium">be able to, manage to</td>
+                                <td class="p-3 italic">Have you <span class="text-accentSage font-semibold">managed to</span> finish the report yet?</td>
+                            </tr>
+                            <tr class="hover:bg-lightHighlight/30 transition-colors">
+                                <td class="p-3 font-bold text-accentIndigo">Future</td>
+                                <td class="p-3 font-mono font-medium">be able to, manage to</td>
+                                <td class="p-3 italic">I <span class="text-accentTerracotta font-semibold">won't be able to</span> meet you later.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Key Usage Visual Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    
+                    <!-- Card 1: General Ability -->
+                    <div class="p-4 rounded-xl border border-beigeBorder bg-white shadow-xs space-y-2">
+                        <span class="text-xs font-bold text-accentIndigo uppercase tracking-wider bg-accentIndigo/10 px-2.5 py-0.5 rounded">
+                            General Ability (Present & Past)
+                        </span>
+                        <p class="text-xs text-gray-600">Use <b>can / could</b> for general skills or ongoing background abilities.</p>
+                        <div class="space-y-1 text-xs">
+                            <div class="p-2 bg-lightHighlight rounded border border-beigeBorder">
+                                <b>Can</b> you remember much about it? <span class="text-gray-500">(= Are you able to remember?)</span>
+                            </div>
+                            <div class="p-2 bg-lightHighlight rounded border border-beigeBorder">
+                                He <b>could</b> speak French and Italian, but he <b>couldn't</b> remember his name.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Specific Occasion in the Past -->
+                    <div class="p-4 rounded-xl border border-amber-200 bg-amber-50/40 shadow-xs space-y-2">
+                        <span class="text-xs font-bold text-amber-800 uppercase tracking-wider bg-amber-200/60 px-2.5 py-0.5 rounded">
+                            Specific Occasion in the Past
+                        </span>
+                        <p class="text-xs text-amber-900">
+                            Use <b>was/were able to</b> or <b>couldn't</b>. Do NOT use positive <i>could</i> for a specific past victory/event!
+                        </p>
+                        <div class="space-y-1 text-xs">
+                            <div class="p-2 bg-white rounded border border-amber-200 text-emerald-800 font-mono">
+                                ✓ The police <b>were able to</b> find out that he could speak French.
+                            </div>
+                            <div class="p-2 bg-white rounded border border-red-200 text-red-700 font-mono line-through">
+                                ✗ The police could find out that...
+                            </div>
+                            <div class="p-2 bg-white rounded border border-amber-200 text-gray-700">
+                                Negative exception: He <b>couldn't</b> remember who he was. (<i>couldn't</i> is valid here).
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Manage To -->
+                    <div class="p-4 rounded-xl border border-beigeBorder bg-white shadow-xs space-y-2">
+                        <span class="text-xs font-bold text-accentSage uppercase tracking-wider bg-accentSage/10 px-2.5 py-0.5 rounded">
+                            Difficult Achievements (manage to)
+                        </span>
+                        <p class="text-xs text-gray-600">Expresses overcoming obstacles or achieving something arduous.</p>
+                        <div class="p-2 bg-lightHighlight rounded text-xs italic border border-beigeBorder">
+                            "I've finally <b>managed to</b> give up smoking after all these years!"
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Perfect & Future Forms -->
+                    <div class="p-4 rounded-xl border border-beigeBorder bg-white shadow-xs space-y-2">
+                        <span class="text-xs font-bold text-accentTerracotta uppercase tracking-wider bg-accentTerracotta/10 px-2.5 py-0.5 rounded">
+                            Perfect & Future Requirements
+                        </span>
+                        <p class="text-xs text-gray-600">Since <i>can/could</i> lack participle/future forms, use <b>be able to</b> / <b>manage to</b>.</p>
+                        <div class="space-y-1 text-xs">
+                            <div class="p-2 bg-lightHighlight rounded border border-beigeBorder">
+                                Apparently he's <b>been able to</b> find his family.
+                            </div>
+                            <div class="p-2 bg-lightHighlight rounded border border-beigeBorder">
+                                Within a year he'll probably <b>be able to</b> remember quite a lot.
+                                <span class="block text-red-600 text-[11px] line-through">(not: Within a year he can probably remember...)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Editable Personal Note Box for Section 1 -->
+                <div class="pt-2">
+                    <label class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1 flex items-center gap-1.5">
+                        <i class="fa-solid fa-pen-clip text-accentSage"></i>
+                        <span>My Personal Notes & Mnemonics (Section 1: Ability)</span>
+                    </label>
+                    <textarea id="note-section-1" oninput="saveNote('section-1')" rows="2" placeholder="Write your own custom notes, memory hooks, or personal examples here..." class="w-full text-xs md:text-sm p-3 rounded-xl border border-beigeBorder bg-lightHighlight/50 focus:bg-white focus:ring-2 focus:ring-accentSage focus:border-transparent outline-none transition-all custom-scrollbar"></textarea>
+                </div>
+            </section>
+
+            <!-- SECTION 2: OTHER USES OF CAN -->
+            <section class="bg-white rounded-2xl p-6 md:p-8 border border-beigeBorder shadow-sm space-y-6">
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-beigeBorder pb-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-8 h-8 rounded-lg bg-accentIndigo text-white flex items-center justify-center font-bold">2</div>
+                        <h3 class="text-xl md:text-2xl font-bold font-heading text-primarySlate">Other Uses of Can</h3>
+                    </div>
+                    <span class="text-xs font-semibold px-3 py-1 bg-accentIndigo/10 text-accentIndigo rounded-full border border-accentIndigo/30">
+                        <i class="fa-solid fa-layer-group mr-1"></i> English Label: Occasional Behavior & Permission
+                    </span>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Usage A: Sometimes -->
+                    <div class="p-5 rounded-xl bg-lightHighlight/50 border border-beigeBorder space-y-3">
+                        <div class="flex items-center gap-2 text-accentIndigo font-bold text-sm">
+                            <i class="fa-solid fa-arrows-rotate"></i>
+                            <span>General Tendency / "Sometimes"</span>
+                        </div>
+                        <p class="text-xs text-gray-600 leading-relaxed">
+                            Native speakers use <b>can</b> to mean <i>"it is sometimes the case that..."</i> or <i>"people occasionally exhibit this behavior"</i>.
+                        </p>
+                        <div class="p-3 bg-white rounded-lg border border-beigeBorder text-xs text-primarySlate">
+                            <p class="font-medium italic">"People <b>can do</b> funny things when they've experienced something terrible."</p>
+                            <p class="text-[11px] text-gray-500 mt-1">➔ Equivalent to: <i>People sometimes do funny things...</i></p>
+                        </div>
+                    </div>
+
+                    <!-- Usage B: Permission -->
+                    <div class="p-5 rounded-xl bg-lightHighlight/50 border border-beigeBorder space-y-3">
+                        <div class="flex items-center gap-2 text-accentIndigo font-bold text-sm">
+                            <i class="fa-solid fa-key"></i>
+                            <span>Asking for & Giving Permission</span>
+                        </div>
+                        <p class="text-xs text-gray-600 leading-relaxed">
+                            Used in daily informal/semi-formal speech to request or grant rights to do something.
+                        </p>
+                        <div class="p-3 bg-white rounded-lg border border-beigeBorder text-xs space-y-1.5">
+                            <p class="text-gray-700"><b>A:</b> "<b>Can I</b> borrow the car this afternoon?"</p>
+                            <p class="text-gray-700"><b>B:</b> "You <b>can</b> borrow it, but I need it later this evening."</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Editable Personal Note Box for Section 2 -->
+                <div class="pt-2">
+                    <label class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1 flex items-center gap-1.5">
+                        <i class="fa-solid fa-pen-clip text-accentIndigo"></i>
+                        <span>My Personal Notes (Section 2: Other Uses of Can)</span>
+                    </label>
+                    <textarea id="note-section-2" oninput="saveNote('section-2')" rows="2" placeholder="Write your own custom notes here..." class="w-full text-xs md:text-sm p-3 rounded-xl border border-beigeBorder bg-lightHighlight/50 focus:bg-white focus:ring-2 focus:ring-accentIndigo focus:border-transparent outline-none transition-all custom-scrollbar"></textarea>
+                </div>
+            </section>
+
+            <!-- SECTION 3: POSSIBILITY & DEGREE OF CERTAINTY -->
+            <section class="bg-white rounded-2xl p-6 md:p-8 border border-beigeBorder shadow-sm space-y-6">
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-beigeBorder pb-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-8 h-8 rounded-lg bg-accentTerracotta text-white flex items-center justify-center font-bold">3</div>
+                        <h3 class="text-xl md:text-2xl font-bold font-heading text-primarySlate">Possibility & Degree of Certainty</h3>
+                    </div>
+                    <span class="text-xs font-semibold px-3 py-1 bg-accentTerracotta/10 text-accentTerracotta rounded-full border border-accentTerracotta/30">
+                        <i class="fa-solid fa-gauge-high mr-1"></i> English Label: Evidence Strength Spectrum
+                    </span>
+                </div>
+
+                <!-- Interactive Visual Certainty Meter -->
+                <div class="p-5 bg-lightHighlight/60 rounded-xl border border-beigeBorder space-y-4">
+                    <h4 class="text-xs font-bold text-gray-700 uppercase tracking-wider flex items-center gap-2">
+                        <i class="fa-solid fa-chart-simple text-accentTerracotta"></i> Degree of Evidence & Probability Spectrum
+                    </h4>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+                        <div class="bg-emerald-50 border border-emerald-200 p-3 rounded-xl text-center space-y-1">
+                            <span class="text-xs font-bold text-emerald-800 uppercase block">Very Likely (~90-95%)</span>
+                            <div class="text-lg font-bold font-mono text-emerald-700">must</div>
+                            <p class="text-[11px] text-emerald-900">Strong positive evidence supports the deduction.</p>
+                        </div>
+                        <div class="bg-amber-50 border border-amber-200 p-3 rounded-xl text-center space-y-1">
+                            <span class="text-xs font-bold text-amber-800 uppercase block">Possible (~30-50%)</span>
+                            <div class="text-lg font-bold font-mono text-amber-700">might, may, could, may not, might not</div>
+                            <p class="text-[11px] text-amber-900">Uncertainty or partial evidence.</p>
+                        </div>
+                        <div class="bg-rose-50 border border-rose-200 p-3 rounded-xl text-center space-y-1">
+                            <span class="text-xs font-bold text-rose-800 uppercase block">Very Unlikely (~0-5%)</span>
+                            <div class="text-lg font-bold font-mono text-rose-700">can't, couldn't</div>
+                            <p class="text-[11px] text-rose-900">Strong negative evidence makes it nearly impossible.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Critical Native Logic Rules & Nuances -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+                    
+                    <div class="p-4 rounded-xl border border-beigeBorder bg-white space-y-2">
+                        <div class="font-bold text-accentIndigo flex items-center gap-1.5">
+                            <i class="fa-solid fa-equals"></i>
+                            <span>Equal Positive Probability</span>
+                        </div>
+                        <p class="text-gray-600"><b>Could, may, and might</b> express the exact same degree of possibility:</p>
+                        <div class="p-2 bg-lightHighlight rounded italic font-mono text-gray-800">
+                            He <b>may / might / could</b> remember some things already.
+                        </div>
+                    </div>
+
+                    <div class="p-4 rounded-xl border border-beigeBorder bg-white space-y-2">
+                        <div class="font-bold text-accentTerracotta flex items-center gap-1.5">
+                            <i class="fa-solid fa-hourglass-half"></i>
+                            <span>Past Impossibility</span>
+                        </div>
+                        <p class="text-gray-600"><b>Couldn't</b> expresses the same probability as <b>can't</b> (usually about the past):</p>
+                        <div class="p-2 bg-lightHighlight rounded italic font-mono text-gray-800">
+                            The police realised he <b>couldn't</b> be Canadian. <span class="block text-[10px] text-gray-500 font-sans">(= very unlikely that he was Canadian)</span>
+                        </div>
+                    </div>
+
+                    <div class="p-4 rounded-xl border border-red-200 bg-red-50/50 space-y-2">
+                        <div class="font-bold text-red-700 flex items-center gap-1.5">
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                            <span>CRITICAL WARNING: May Not ≠ Couldn't</span>
+                        </div>
+                        <p class="text-red-900"><b>May not</b> and <b>might not</b> do NOT express the same probability as <i>couldn't</i>!</p>
+                        <div class="p-2 bg-white rounded border border-red-200 text-gray-800 font-mono">
+                            The supermarket <b>may/might not</b> be open today... <span class="block text-[10px] text-red-700 font-sans">(not: couldn't be open)</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Temporal Formulas Matrix (Present, Past, Future) -->
+                <div class="space-y-4">
+                    <h4 class="text-sm font-bold text-primarySlate uppercase tracking-wider">
+                        <i class="fa-solid fa-clock-rotate-left text-accentIndigo mr-1"></i> Time Frames & Structural Patterns
+                    </h4>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        
+                        <!-- Present -->
+                        <div class="p-4 rounded-xl border border-beigeBorder bg-white space-y-3">
+                            <span class="text-xs font-bold text-accentIndigo uppercase bg-accentIndigo/10 px-2 py-0.5 rounded">Present Time Frame</span>
+                            <ul class="space-y-2 text-xs">
+                                <li class="p-2 bg-lightHighlight rounded">
+                                    <span class="font-mono font-semibold text-accentIndigo block">Modal + Infinitive (without to)</span>
+                                    <i>He <b>may remember</b> some things already.</i>
+                                    <span class="block text-[10px] text-gray-500">(= possible he remembers now)</span>
+                                </li>
+                                <li class="p-2 bg-lightHighlight rounded">
+                                    <span class="font-mono font-semibold text-accentIndigo block">Modal + be + -ing (In Progress Now)</span>
+                                    <i>They <b>must be having</b> a difficult time.</i><br>
+                                    <i>She <b>might be talking</b> to her sister.</i>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Past -->
+                        <div class="p-4 rounded-xl border border-beigeBorder bg-white space-y-3">
+                            <span class="text-xs font-bold text-accentSage uppercase bg-accentSage/10 px-2 py-0.5 rounded">Past Time Frame</span>
+                            <ul class="space-y-2 text-xs">
+                                <li class="p-2 bg-lightHighlight rounded">
+                                    <span class="font-mono font-semibold text-accentSage block">Modal + have + Past Participle</span>
+                                    <i>He <b>must have hit</b> his head.</i> <span class="text-[10px] text-gray-500">(strong evidence)</span><br>
+                                    <i>He <b>could have had</b> a wife.</i> <span class="text-[10px] text-gray-500">(possible situation)</span><br>
+                                    <i>He <b>can't have been</b> married.</i> <span class="text-[10px] text-gray-500">(strong negative evidence)</span>
+                                </li>
+                                <li class="p-2 bg-lightHighlight rounded">
+                                    <span class="font-mono font-semibold text-accentSage block">Modal + have been + -ing (In Progress Past)</span>
+                                    <i>He <b>might have been trying</b> to run away from his past.</i>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Future -->
+                        <div class="p-4 rounded-xl border border-beigeBorder bg-white space-y-3">
+                            <span class="text-xs font-bold text-accentTerracotta uppercase bg-accentTerracotta/10 px-2 py-0.5 rounded">Future Time Frame</span>
+                            <ul class="space-y-2 text-xs">
+                                <li class="p-2 bg-lightHighlight rounded">
+                                    <span class="font-mono font-semibold text-accentTerracotta block">Modal + Infinitive (without to)</span>
+                                    <i>He <b>could make</b> a total recovery one day.</i>
+                                </li>
+                                <li class="p-2 bg-lightHighlight rounded">
+                                    <span class="font-mono font-semibold text-accentTerracotta block">Modal + be + -ing (In Progress Future)</span>
+                                    <i>I <b>might be meeting</b> John later.</i>
+                                </li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Editable Personal Note Box for Section 3 -->
+                <div class="pt-2">
+                    <label class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1 flex items-center gap-1.5">
+                        <i class="fa-solid fa-pen-clip text-accentTerracotta"></i>
+                        <span>My Personal Notes (Section 3: Possibility & Certainty)</span>
+                    </label>
+                    <textarea id="note-section-3" oninput="saveNote('section-3')" rows="2" placeholder="Write your own custom notes here..." class="w-full text-xs md:text-sm p-3 rounded-xl border border-beigeBorder bg-lightHighlight/50 focus:bg-white focus:ring-2 focus:ring-accentTerracotta focus:border-transparent outline-none transition-all custom-scrollbar"></textarea>
+                </div>
+            </section>
+
+            <!-- SECTION 4: EXPRESSING POSSIBILITY & OPINIONS IN WRITTEN TEXTS -->
+            <section class="bg-white rounded-2xl p-6 md:p-8 border border-beigeBorder shadow-sm space-y-6">
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-beigeBorder pb-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-8 h-8 rounded-lg bg-accentAmber text-white flex items-center justify-center font-bold">4</div>
+                        <h3 class="text-xl md:text-2xl font-bold font-heading text-primarySlate">Expressing Possibility & Opinions in Written Texts</h3>
+                    </div>
+                    <span class="text-xs font-semibold px-3 py-1 bg-accentAmber/10 text-accentAmber rounded-full border border-accentAmber/30">
+                        <i class="fa-solid fa-feather mr-1"></i> English Label: Academic Softening & Diplomacy
+                    </span>
+                </div>
+
+                <!-- Native Logic Explanation Callout -->
+                <div class="bg-[#FFFDF5] border-l-4 border-accentAmber p-4 rounded-r-xl">
+                    <h4 class="text-sm font-bold text-amber-900 flex items-center gap-2 mb-1">
+                        <i class="fa-solid fa-graduation-cap"></i> Native Logic: Why Academic Writing Uses Modals to "Soften" Statements
+                    </h4>
+                    <p class="text-xs md:text-sm text-gray-700 leading-relaxed">
+                        In formal and academic English, writing with absolute claims (e.g. <i>"This causes problem X"</i>) sounds overly aggressive, unscientific, or unsubstantiated. Native speakers use modals like <span class="font-bold text-amber-800">may, can, could</span> as <b>diplomatic buffers</b> to show they are expressing an opinion or a probabilistic observation rather than an unproven absolute fact.
+                    </p>
+                </div>
+
+                <!-- Comparison Matrix: Student Work vs Teacher Reaction -->
+                <div class="overflow-x-auto rounded-xl border border-beigeBorder">
+                    <table class="w-full text-left text-xs md:text-sm">
+                        <thead class="bg-lightHighlight text-primarySlate uppercase text-[11px] font-bold tracking-wider">
+                            <tr>
+                                <th class="p-3 border-b border-beigeBorder w-2/3">Student's Writing Example</th>
+                                <th class="p-3 border-b border-beigeBorder w-1/3">Native Teacher's Feedback</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-beigeBorder text-gray-700">
+                            <tr class="bg-red-50/30">
+                                <td class="p-3 italic text-red-900">
+                                    "People <u>are</u> unkind about their colleagues but it <u>is simply because</u> they are feeling insecure at work."
+                                </td>
+                                <td class="p-3 font-semibold text-red-700 flex items-center gap-1.5">
+                                    <i class="fa-solid fa-circle-question text-red-500"></i> "How do you know this for a fact?"
+                                </td>
+                            </tr>
+                            <tr class="bg-emerald-50/30">
+                                <td class="p-3 italic text-emerald-900 font-medium">
+                                    "People <span class="bg-emerald-200/60 px-1 rounded">can be</span> unkind about their colleagues but it <span class="bg-emerald-200/60 px-1 rounded">may simply be</span> because they are feeling insecure at work."
+                                </td>
+                                <td class="p-3 font-semibold text-emerald-700 flex items-center gap-1.5">
+                                    <i class="fa-solid fa-circle-check text-emerald-500"></i> "Good sentence. Well balanced."
+                                </td>
+                            </tr>
+                            <tr class="bg-red-50/30">
+                                <td class="p-3 italic text-red-900">
+                                    "Banning cars with high fuel consumption is a good idea, as it <u>will result</u> in less pollution."
+                                </td>
+                                <td class="p-3 font-semibold text-red-700 flex items-center gap-1.5">
+                                    <i class="fa-solid fa-triangle-exclamation text-red-500"></i> "This is a very strong opinion."
+                                </td>
+                            </tr>
+                            <tr class="bg-emerald-50/30">
+                                <td class="p-3 italic text-emerald-900 font-medium">
+                                    "Banning cars with high fuel consumption <span class="bg-emerald-200/60 px-1 rounded">may be</span> a good idea, as it <span class="bg-emerald-200/60 px-1 rounded">could result</span> in less pollution."
+                                </td>
+                                <td class="p-3 font-semibold text-emerald-700 flex items-center gap-1.5">
+                                    <i class="fa-solid fa-circle-check text-emerald-500"></i> "Good sentence. You are making your opinion 'softer'."
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Editable Personal Note Box for Section 4 -->
+                <div class="pt-2">
+                    <label class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1 flex items-center gap-1.5">
+                        <i class="fa-solid fa-pen-clip text-accentAmber"></i>
+                        <span>My Personal Notes (Section 4: Softening Opinions)</span>
+                    </label>
+                    <textarea id="note-section-4" oninput="saveNote('section-4')" rows="2" placeholder="Write your own custom notes here..." class="w-full text-xs md:text-sm p-3 rounded-xl border border-beigeBorder bg-lightHighlight/50 focus:bg-white focus:ring-2 focus:ring-accentAmber focus:border-transparent outline-none transition-all custom-scrollbar"></textarea>
+                </div>
+            </section>
+
+            <!-- SECTION 5: ALTERNATIVES TO MODALS -->
+            <section class="bg-white rounded-2xl p-6 md:p-8 border border-beigeBorder shadow-sm space-y-6">
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-beigeBorder pb-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-8 h-8 rounded-lg bg-accentSky text-white flex items-center justify-center font-bold">5</div>
+                        <h3 class="text-xl md:text-2xl font-bold font-heading text-primarySlate">Alternatives to Modals</h3>
+                    </div>
+                    <span class="text-xs font-semibold px-3 py-1 bg-accentSky/10 text-accentSky rounded-full border border-accentSky/30">
+                        <i class="fa-solid fa-shuffle mr-1"></i> English Label: Synonymous Structures & Adverbs
+                    </span>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Method 1: Adverbs -->
+                    <div class="p-5 rounded-xl border border-beigeBorder bg-lightHighlight/40 space-y-3">
+                        <span class="text-xs font-bold text-accentSky uppercase tracking-wider bg-accentSky/10 px-2.5 py-0.5 rounded">
+                            Method 1: Probability Adverbs
+                        </span>
+                        <p class="text-xs text-gray-600">
+                            Words like <b>certainly, probably, possibly, perhaps, maybe</b> can express identical probability levels without using modal auxiliary verbs.
+                        </p>
+                        <div class="p-3 bg-white rounded-lg border border-beigeBorder text-xs space-y-1">
+                            <p class="font-medium text-gray-800">"He had <b>probably</b> been attacked and robbed."</p>
+                            <p class="text-accentSky font-semibold text-[11px]">➔ Equivalent Modal: <i>(= He must have been attacked and robbed)</i></p>
+                        </div>
+                    </div>
+
+                    <!-- Method 2: Impersonal Constructions -->
+                    <div class="p-5 rounded-xl border border-beigeBorder bg-lightHighlight/40 space-y-3">
+                        <span class="text-xs font-bold text-accentIndigo uppercase tracking-wider bg-accentIndigo/10 px-2.5 py-0.5 rounded">
+                            Method 2: Impersonal Sentence Formula
+                        </span>
+                        <p class="text-xs text-gray-600 font-mono">
+                            Formula: <b>it + be + certain / likely / probable / possible / impossible</b>
+                        </p>
+                        <div class="space-y-2 text-xs">
+                            <div class="p-2.5 bg-white rounded-lg border border-beigeBorder">
+                                <p class="text-gray-800">"<b>It is possible to</b> program your computer to translate texts automatically."</p>
+                                <p class="text-accentIndigo text-[11px]">➔ Equivalent Modal: <i>(= You can program your computer...)</i></p>
+                            </div>
+                            <div class="p-2.5 bg-white rounded-lg border border-beigeBorder">
+                                <p class="text-gray-800">"<b>It is possible that</b> the train will be late."</p>
+                                <p class="text-accentIndigo text-[11px]">➔ Equivalent Modal: <i>(= The train might be late)</i></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Editable Personal Note Box for Section 5 -->
+                <div class="pt-2">
+                    <label class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1 flex items-center gap-1.5">
+                        <i class="fa-solid fa-pen-clip text-accentSky"></i>
+                        <span>My Personal Notes (Section 5: Alternatives to Modals)</span>
+                    </label>
+                    <textarea id="note-section-5" oninput="saveNote('section-5')" rows="2" placeholder="Write your own custom notes here..." class="w-full text-xs md:text-sm p-3 rounded-xl border border-beigeBorder bg-lightHighlight/50 focus:bg-white focus:ring-2 focus:ring-accentSky focus:border-transparent outline-none transition-all custom-scrollbar"></textarea>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- TAB 2: ACTIVE RECALL STUDIO -->
+        <div id="tab-recall" class="tab-content hidden space-y-8">
+            
+            <!-- Active Recall Sub-Navigation Bar -->
+            <div class="bg-white p-4 rounded-2xl border border-beigeBorder shadow-sm flex flex-wrap items-center justify-between gap-3">
+                <div>
+                    <h3 class="text-lg font-bold font-heading text-primarySlate flex items-center gap-2">
+                        <i class="fa-solid fa-brain text-accentTerracotta"></i> Active Recall Training Modes
+                    </h3>
+                    <p class="text-xs text-gray-500">Test your recall, native logic intuition, and tone transformation skills.</p>
+                </div>
+
+                <div class="flex items-center space-x-1 sm:space-x-2 bg-lightHighlight p-1 rounded-xl text-xs font-semibold">
+                    <button onclick="switchRecallMode('cards')" id="recall-btn-cards" class="recall-subtab active px-3 py-1.5 rounded-lg bg-white text-accentTerracotta shadow-xs">
+                        <i class="fa-solid fa-clone mr-1"></i> Flip Cards
+                    </button>
+                    <button onclick="switchRecallMode('cloze')" id="recall-btn-cloze" class="recall-subtab px-3 py-1.5 rounded-lg text-gray-600">
+                        <i class="fa-solid fa-pen-ruler mr-1"></i> Cloze Challenge
+                    </button>
+                    <button onclick="switchRecallMode('logic')" id="recall-btn-logic" class="recall-subtab px-3 py-1.5 rounded-lg text-gray-600">
+                        <i class="fa-solid fa-bullseye mr-1"></i> Native Logic Spotter
+                    </button>
+                    <button onclick="switchRecallMode('softener')" id="recall-btn-softener" class="recall-subtab px-3 py-1.5 rounded-lg text-gray-600">
+                        <i class="fa-solid fa-feather mr-1"></i> Tone Softener
+                    </button>
+                </div>
+            </div>
+
+            <!-- MODE 1: FLIP CARDS -->
+            <div id="recall-mode-cards" class="recall-pane space-y-6">
+                <div class="max-w-2xl mx-auto space-y-4">
+                    
+                    <div class="flex items-center justify-between text-xs text-gray-500 font-semibold px-1">
+                        <span>Card <span id="card-index">1</span> of <span id="card-total">6</span></span>
+                        <span id="card-tag" class="bg-accentIndigo/10 text-accentIndigo px-2.5 py-0.5 rounded-full uppercase">Ability</span>
+                    </div>
+
+                    <!-- Flip Card Container -->
+                    <div onclick="flipCard()" class="perspective-1000 w-full h-80 cursor-pointer group">
+                        <div id="card-inner" class="transform-style-3d transition-transform duration-500 w-full h-full relative rounded-2xl shadow-md border border-beigeBorder bg-white">
+                            
+                            <!-- Front -->
+                            <div class="backface-hidden absolute inset-0 p-6 md:p-8 flex flex-col items-center justify-center text-center space-y-4">
+                                <span class="text-xs font-bold uppercase tracking-wider text-accentTerracotta bg-accentTerracotta/10 px-3 py-1 rounded-full">
+                                    Question / Recall Prompt
+                                </span>
+                                <h4 id="card-question" class="text-lg md:text-xl font-bold font-heading text-primarySlate">
+                                    Loading prompt...
+                                </h4>
+                                <p class="text-xs text-gray-400 font-medium">
+                                    <i class="fa-solid fa-hand-pointer mr-1"></i> Click card to reveal Native Logic Answer
+                                </p>
+                            </div>
+
+                            <!-- Back -->
+                            <div class="rotate-y-180 backface-hidden absolute inset-0 p-6 md:p-8 flex flex-col items-center justify-center text-center space-y-4 bg-[#FAF8F5] rounded-2xl border-2 border-accentIndigo/20">
+                                <span class="text-xs font-bold uppercase tracking-wider text-accentSage bg-accentSage/10 px-3 py-1 rounded-full">
+                                    Native Logic Explanation
+                                </span>
+                                <div id="card-answer" class="text-sm md:text-base font-medium text-primarySlate space-y-2">
+                                    Loading answer...
+                                </div>
+                                <div id="card-example" class="text-xs italic text-gray-600 bg-white p-3 rounded-xl border border-beigeBorder w-full">
+                                    Loading example...
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Card Navigation Controls -->
+                    <div class="flex items-center justify-between pt-2">
+                        <button onclick="prevCard()" class="px-4 py-2 bg-white rounded-xl border border-beigeBorder text-xs font-bold text-gray-700 hover:bg-lightHighlight transition-all">
+                            <i class="fa-solid fa-arrow-left mr-1"></i> Previous
+                        </button>
+                        <button onclick="nextCard()" class="px-5 py-2 bg-accentIndigo text-white rounded-xl text-xs font-bold shadow-sm hover:bg-accentIndigo/90 transition-all">
+                            Next Card <i class="fa-solid fa-arrow-right ml-1"></i>
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- MODE 2: CLOZE CHALLENGE -->
+            <div id="recall-mode-cloze" class="recall-pane hidden space-y-6">
+                <div class="max-w-3xl mx-auto bg-white p-6 md:p-8 rounded-2xl border border-beigeBorder shadow-sm space-y-6">
+                    <div class="border-b border-beigeBorder pb-3">
+                        <h4 class="text-base font-bold font-heading text-primarySlate flex items-center gap-2">
+                            <i class="fa-solid fa-pen-ruler text-accentSage"></i> Cloze Test: Modal Verbs in Context
+                        </h4>
+                        <p class="text-xs text-gray-500">Fill in the blank with the correct modal verb structure matching the exact book rules.</p>
+                    </div>
+
+                    <div id="cloze-container" class="space-y-6">
+                        <!-- Questions will be dynamically rendered here -->
+                    </div>
+
+                    <button onclick="checkClozeAnswers()" class="w-full py-3 bg-accentSage text-white font-bold rounded-xl text-sm shadow-sm hover:bg-accentSage/90 transition-all">
+                        <i class="fa-solid fa-check mr-1"></i> Validate All Answers
+                    </button>
+                </div>
+            </div>
+
+            <!-- MODE 3: NATIVE LOGIC SPOTTER -->
+            <div id="recall-mode-logic" class="recall-pane hidden space-y-6">
+                <div class="max-w-3xl mx-auto bg-white p-6 md:p-8 rounded-2xl border border-beigeBorder shadow-sm space-y-6">
+                    <div class="border-b border-beigeBorder pb-3">
+                        <h4 class="text-base font-bold font-heading text-primarySlate flex items-center gap-2">
+                            <i class="fa-solid fa-bullseye text-accentTerracotta"></i> Spot the Unnatural / Incorrect Grammar
+                        </h4>
+                        <p class="text-xs text-gray-500">Select which of the two sentences sounds correct and natural to a native English speaker, and learn why.</p>
+                    </div>
+
+                    <div id="logic-spotter-container" class="space-y-6">
+                        <!-- Dynamic content -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- MODE 4: TONE SOFTENER -->
+            <div id="recall-mode-softener" class="recall-pane hidden space-y-6">
+                <div class="max-w-3xl mx-auto bg-white p-6 md:p-8 rounded-2xl border border-beigeBorder shadow-sm space-y-6">
+                    <div class="border-b border-beigeBorder pb-3">
+                        <h4 class="text-base font-bold font-heading text-primarySlate flex items-center gap-2">
+                            <i class="fa-solid fa-feather text-accentAmber"></i> Written Text Tone Softening Practice
+                        </h4>
+                        <p class="text-xs text-gray-500">Transform blunt/overly-strong claims into diplomatic academic sentences using modals.</p>
+                    </div>
+
+                    <div id="softener-container" class="space-y-6">
+                        <!-- Dynamic Content -->
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- TAB 3: DECISION FLOWCHART MAP -->
+        <div id="tab-flowchart" class="tab-content hidden space-y-8">
+            <div class="bg-white p-6 md:p-8 rounded-2xl border border-beigeBorder shadow-sm space-y-6">
+                <div class="border-b border-beigeBorder pb-4">
+                    <span class="text-xs font-bold text-accentIndigo uppercase tracking-wider bg-accentIndigo/10 px-2.5 py-0.5 rounded">Visual Mindmap</span>
+                    <h3 class="text-xl md:text-2xl font-bold font-heading text-primarySlate mt-1">
+                        Modal Choice Decision Navigator
+                    </h3>
+                    <p class="text-xs text-gray-600">Follow the visual branching logic to choose the exact modal verb for your sentence context.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 relative">
+                    
+                    <!-- Branch 1: Ability -->
+                    <div class="p-5 rounded-2xl bg-[#F4F8F5] border border-accentSage/30 space-y-4">
+                        <div class="flex items-center space-x-2 text-accentSage font-bold text-base">
+                            <div class="w-7 h-7 rounded-lg bg-accentSage text-white flex items-center justify-center text-xs">1</div>
+                            <span>Ability & Capacity</span>
+                        </div>
+                        <div class="space-y-3 text-xs">
+                            <div class="p-3 bg-white rounded-xl border border-beigeBorder space-y-1">
+                                <span class="font-bold text-gray-800 block">General skill in Present/Past?</span>
+                                <p class="text-accentSage font-mono font-bold">➔ Use CAN / COULD</p>
+                            </div>
+                            <div class="p-3 bg-white rounded-xl border border-beigeBorder space-y-1">
+                                <span class="font-bold text-gray-800 block">Single specific past event success?</span>
+                                <p class="text-accentSage font-mono font-bold">➔ WAS/WERE ABLE TO / MANAGED TO</p>
+                                <p class="text-[10px] text-red-600 font-sans">(Never use positive 'could')</p>
+                            </div>
+                            <div class="p-3 bg-white rounded-xl border border-beigeBorder space-y-1">
+                                <span class="font-bold text-gray-800 block">Future or Perfect forms?</span>
+                                <p class="text-accentSage font-mono font-bold">➔ BE ABLE TO / MANAGE TO</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Branch 2: Possibility -->
+                    <div class="p-5 rounded-2xl bg-[#FFFBF0] border border-accentAmber/30 space-y-4">
+                        <div class="flex items-center space-x-2 text-amber-800 font-bold text-base">
+                            <div class="w-7 h-7 rounded-lg bg-accentAmber text-white flex items-center justify-center text-xs">2</div>
+                            <span>Possibility / Deduction</span>
+                        </div>
+                        <div class="space-y-3 text-xs">
+                            <div class="p-3 bg-white rounded-xl border border-beigeBorder space-y-1">
+                                <span class="font-bold text-gray-800 block">Strong evidence (90%+ likely)?</span>
+                                <p class="text-amber-800 font-mono font-bold">➔ MUST</p>
+                            </div>
+                            <div class="p-3 bg-white rounded-xl border border-beigeBorder space-y-1">
+                                <span class="font-bold text-gray-800 block">Possible (~50% likely)?</span>
+                                <p class="text-amber-800 font-mono font-bold">➔ MAY / MIGHT / COULD</p>
+                            </div>
+                            <div class="p-3 bg-white rounded-xl border border-beigeBorder space-y-1">
+                                <span class="font-bold text-gray-800 block">Very unlikely (~0-5% likely)?</span>
+                                <p class="text-amber-800 font-mono font-bold">➔ CAN'T / COULDN'T</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Branch 3: Time Aspect -->
+                    <div class="p-5 rounded-2xl bg-[#F6F5F9] border border-accentIndigo/30 space-y-4">
+                        <div class="flex items-center space-x-2 text-accentIndigo font-bold text-base">
+                            <div class="w-7 h-7 rounded-lg bg-accentIndigo text-white flex items-center justify-center text-xs">3</div>
+                            <span>Time & Action Aspect</span>
+                        </div>
+                        <div class="space-y-3 text-xs">
+                            <div class="p-3 bg-white rounded-xl border border-beigeBorder space-y-1">
+                                <span class="font-bold text-gray-800 block">Happening Right Now?</span>
+                                <p class="text-accentIndigo font-mono font-bold">➔ Modal + be + V-ing</p>
+                            </div>
+                            <div class="p-3 bg-white rounded-xl border border-beigeBorder space-y-1">
+                                <span class="font-bold text-gray-800 block">Past event/deduction?</span>
+                                <p class="text-accentIndigo font-mono font-bold">➔ Modal + have + V3/ed</p>
+                            </div>
+                            <div class="p-3 bg-white rounded-xl border border-beigeBorder space-y-1">
+                                <span class="font-bold text-gray-800 block">Past ongoing action?</span>
+                                <p class="text-accentIndigo font-mono font-bold">➔ Modal + have been + V-ing</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- TAB 4: MY NOTES HUB -->
+        <div id="tab-notes" class="tab-content hidden space-y-8">
+            <div class="bg-white p-6 md:p-8 rounded-2xl border border-beigeBorder shadow-sm space-y-6">
+                <div class="flex flex-wrap items-center justify-between gap-3 border-b border-beigeBorder pb-4">
+                    <div>
+                        <h3 class="text-xl md:text-2xl font-bold font-heading text-primarySlate flex items-center gap-2">
+                            <i class="fa-solid fa-box-archive text-accentIndigo"></i> My Consolidated Grammar Notes Hub
+                        </h3>
+                        <p class="text-xs text-gray-500">All your personal notes saved across sections in one place. Automatically stored in your browser.</p>
+                    </div>
+                    <button onclick="clearAllNotes()" class="px-3 py-1.5 bg-red-50 text-red-700 hover:bg-red-100 border border-red-200 rounded-lg text-xs font-bold transition-all">
+                        <i class="fa-solid fa-trash mr-1"></i> Reset All Notes
+                    </button>
+                </div>
+
+                <div id="consolidated-notes-list" class="space-y-4">
+                    <!-- Dynamic rendering of notes -->
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-beigeBorder py-6 text-center text-xs text-gray-500 bg-white mt-12">
+        <p class="font-medium">Visual Learner English Grammar Studio • Based on 100% textbook content</p>
+    </footer>
+
+    <!-- Application Logic Script -->
+    <script>
+        // State variables
+        let currentCardIndex = 0;
+        let isCardFlipped = false;
+
+        // Flashcards Data (100% textbook content)
+        const flashcards = [
+            {
+                tag: "Ability - General vs Specific",
+                question: "When talking about a SPECIFIC accomplishment in the past, can we use positive 'could'?",
+                answer: "<b>NO!</b> We must use <b>was/were able to</b> or <b>managed to</b>.",
+                example: "✓ The police <b>were able to</b> find out his name. (NOT: The police could find out)"
+            },
+            {
+                tag: "Ability - Hard Tasks",
+                question: "Which verb phrase specifically highlights that an action was difficult to achieve?",
+                answer: "<b>manage to</b>",
+                example: "I've finally <b>managed to</b> give up smoking after all these years!"
+            },
+            {
+                tag: "Possibility - Nuance Warning",
+                question: "Does 'may not' express the same degree of impossibility as 'couldn't'?",
+                answer: "<b>NO!</b> 'May not' means ~50% chance it won't happen. 'Couldn't' means ~0% (impossible).",
+                example: "The supermarket <b>may not be open</b> today (it's a Bank Holiday)."
+            },
+            {
+                tag: "Possibility - Continuous Action in Past",
+                question: "What is the structural formula for a past continuous possibility?",
+                answer: "<b>Modal + have been + -ing</b>",
+                example: "He <b>might have been trying</b> to run away from his past."
+            },
+            {
+                tag: "Written Texts - Softening",
+                question: "Why do native speakers replace 'will' or 'is' with 'may/could/can' in written texts?",
+                answer: "To <b>soften</b> their opinion and present ideas as reasonable viewpoints rather than aggressive/unproven facts.",
+                example: "Banning cars <b>may be</b> a good idea as it <b>could result</b> in less pollution."
+            },
+            {
+                tag: "Alternatives to Modals",
+                question: "How can you rewrite 'He must have been attacked' using an adverb?",
+                answer: "Use <b>probably</b>.",
+                example: "He had <b>probably</b> been attacked and robbed."
+            }
+        ];
+
+        // Cloze Test Questions
+        const clozeQuestions = [
+            {
+                id: 1,
+                sentence: "The police ____________ (find out) that he could speak French after an intensive search.",
+                options: ["were able to find out", "could find out", "can find out"],
+                correct: "were able to find out",
+                explanation: "Specific past success requires 'were able to' or 'managed to', not positive 'could'."
+            },
+            {
+                id: 2,
+                sentence: "Within a year he'll probably ____________ (remember) quite a lot.",
+                options: ["be able to remember", "can remember", "could remember"],
+                correct: "be able to remember",
+                explanation: "Future ability requires 'be able to' because 'can' lacks future tense form."
+            },
+            {
+                id: 3,
+                sentence: "In the attack he ____________ (hit) his head because he has a massive bump.",
+                options: ["must have hit", "can hit", "should hit"],
+                correct: "must have hit",
+                explanation: "Strong positive evidence for a past event requires 'must have + V3'."
+            },
+            {
+                id: 4,
+                sentence: "The phone is engaged. She ____________ (talk) to her sister right now.",
+                options: ["might be talking", "might talk", "might have talked"],
+                correct: "might be talking",
+                explanation: "Action in progress right now requires 'might + be + -ing'."
+            }
+        ];
+
+        // Native Logic Spotter Questions
+        const logicQuestions = [
+            {
+                id: 1,
+                optionA: "They weren't able to find out his name.",
+                optionB: "They didn't could find out his name.",
+                correct: "A",
+                explanation: "Modals act as their own auxiliaries. Do not use 'did/didn't' with modal verbs!"
+            },
+            {
+                id: 2,
+                optionA: "People are unkind about colleagues because they are feeling insecure.",
+                optionB: "People can be unkind about colleagues but it may simply be because they are feeling insecure.",
+                correct: "B",
+                explanation: "Option B uses 'can' and 'may' to soften the tone, making it sound well-reasoned and polite in English."
+            },
+            {
+                id: 3,
+                optionA: "It is possible to program your computer to translate texts automatically.",
+                optionB: "It is possible programming your computer to translate texts automatically.",
+                correct: "A",
+                explanation: "The impersonal structure formula is 'It + be + possible + to + infinitive'."
+            }
+        ];
+
+        // Softener Questions
+        const softenerQuestions = [
+            {
+                id: 1,
+                original: "Blunt: 'People are lazy because they lack motivation.'",
+                softened: "Softened: 'People <b>can be</b> lazy, but it <b>may simply be</b> because they lack motivation.'",
+                rule: "Replaces absolute 'are' with modal cushions 'can be' and 'may'."
+            },
+            {
+                id: 2,
+                original: "Blunt: 'Building new railways will solve traffic jam.'",
+                softened: "Softened: 'Building new railways <b>may be</b> a good idea as it <b>could help solve</b> traffic jam.'",
+                rule: "Transforms rigid claim into an open proposal."
+            }
+        ];
+
+        // Initialize on load
+        window.onload = function() {
+            loadNotes();
+            renderFlashcard();
+            renderCloze();
+            renderLogicSpotter();
+            renderSoftener();
+            renderNotesHub();
+        };
+
+        // Tab Switching
+        function switchTab(tabId) {
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
+            document.querySelectorAll('.nav-tab').forEach(el => {
+                el.classList.remove('bg-white', 'text-accentIndigo', 'shadow-sm');
+                el.classList.add('text-gray-600');
+            });
+
+            document.getElementById(`tab-${tabId}`).classList.remove('hidden');
+            const activeBtn = document.getElementById(`tab-btn-${tabId}`);
+            activeBtn.classList.add('bg-white', 'text-accentIndigo', 'shadow-sm');
+            activeBtn.classList.remove('text-gray-600');
+
+            if (tabId === 'notes') {
+                renderNotesHub();
+            }
+        }
+
+        // Active Recall Mode Switcher
+        function switchRecallMode(modeId) {
+            document.querySelectorAll('.recall-pane').forEach(el => el.classList.add('hidden'));
+            document.querySelectorAll('.recall-subtab').forEach(el => {
+                el.classList.remove('bg-white', 'text-accentTerracotta', 'shadow-xs');
+                el.classList.add('text-gray-600');
+            });
+
+            document.getElementById(`recall-mode-${modeId}`).classList.remove('hidden');
+            const activeBtn = document.getElementById(`recall-btn-${modeId}`);
+            activeBtn.classList.add('bg-white', 'text-accentTerracotta', 'shadow-xs');
+            activeBtn.classList.remove('text-gray-600');
+        }
+
+        // Flashcards Logic
+        function renderFlashcard() {
+            const card = flashcards[currentCardIndex];
+            document.getElementById('card-index').innerText = currentCardIndex + 1;
+            document.getElementById('card-total').innerText = flashcards.length;
+            document.getElementById('card-tag').innerText = card.tag;
+            document.getElementById('card-question').innerHTML = card.question;
+            document.getElementById('card-answer').innerHTML = card.answer;
+            document.getElementById('card-example').innerHTML = card.example;
+
+            // Reset flip
+            isCardFlipped = false;
+            document.getElementById('card-inner').classList.remove('rotate-y-180');
+        }
+
+        function flipCard() {
+            isCardFlipped = !isCardFlipped;
+            const inner = document.getElementById('card-inner');
+            if (isCardFlipped) {
+                inner.classList.add('rotate-y-180');
+            } else {
+                inner.classList.remove('rotate-y-180');
+            }
+        }
+
+        function nextCard() {
+            currentCardIndex = (currentCardIndex + 1) % flashcards.length;
+            renderFlashcard();
+        }
+
+        function prevCard() {
+            currentCardIndex = (currentCardIndex - 1 + flashcards.length) % flashcards.length;
+            renderFlashcard();
+        }
+
+        // Render Cloze Test
+        function renderCloze() {
+            const container = document.getElementById('cloze-container');
+            container.innerHTML = clozeQuestions.map((q, idx) => `
+                <div class="p-4 rounded-xl border border-beigeBorder bg-lightHighlight/30 space-y-3">
+                    <p class="text-xs md:text-sm font-medium text-primarySlate">
+                        <span class="font-bold text-accentSage mr-1">Q${idx+1}.</span> ${q.sentence.replace('____________', `<select id="cloze-sel-${q.id}" class="bg-white px-2 py-1 border border-beigeBorder rounded font-semibold text-accentIndigo text-xs outline-none focus:ring-1 focus:ring-accentSage">
+                            <option value="">-- Choose modal --</option>
+                            ${q.options.map(opt => `<option value="${opt}">${opt}</option>`).join('')}
+                        </select>`)}
+                    </p>
+                    <div id="cloze-fb-${q.id}" class="hidden text-xs p-2.5 rounded-lg"></div>
+                </div>
+            `).join('');
+        }
+
+        function checkClozeAnswers() {
+            clozeQuestions.forEach(q => {
+                const sel = document.getElementById(`cloze-sel-${q.id}`);
+                const fb = document.getElementById(`cloze-fb-${q.id}`);
+                fb.classList.remove('hidden', 'bg-emerald-50', 'text-emerald-800', 'bg-red-50', 'text-red-800');
+
+                if (sel.value === q.correct) {
+                    fb.classList.add('bg-emerald-50', 'text-emerald-800');
+                    fb.innerHTML = `<i class="fa-solid fa-circle-check text-emerald-600 mr-1"></i> <b>Correct!</b> ${q.explanation}`;
+                } else {
+                    fb.classList.add('bg-red-50', 'text-red-800');
+                    fb.innerHTML = `<i class="fa-solid fa-circle-xmark text-red-600 mr-1"></i> <b>Incorrect.</b> Correct answer: <span class="font-bold">${q.correct}</span>. ${q.explanation}`;
+                }
+            });
+        }
+
+        // Render Logic Spotter
+        function renderLogicSpotter() {
+            const container = document.getElementById('logic-spotter-container');
+            container.innerHTML = logicQuestions.map((q, idx) => `
+                <div class="p-5 rounded-xl border border-beigeBorder bg-lightHighlight/30 space-y-3">
+                    <span class="text-xs font-bold text-accentTerracotta uppercase tracking-wider">Scenario ${idx+1}</span>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                        <button onclick="selectLogicAnswer(${q.id}, 'A')" id="logic-btn-${q.id}-A" class="p-3 text-left bg-white rounded-xl border border-beigeBorder hover:border-accentIndigo transition-all text-xs text-gray-800">
+                            <b>Option A:</b> ${q.optionA}
+                        </button>
+                        <button onclick="selectLogicAnswer(${q.id}, 'B')" id="logic-btn-${q.id}-B" class="p-3 text-left bg-white rounded-xl border border-beigeBorder hover:border-accentIndigo transition-all text-xs text-gray-800">
+                            <b>Option B:</b> ${q.optionB}
+                        </button>
+                    </div>
+                    <div id="logic-fb-${q.id}" class="hidden text-xs p-3 rounded-xl"></div>
+                </div>
+            `).join('');
+        }
+
+        function selectLogicAnswer(qId, choice) {
+            const q = logicQuestions.find(item => item.id === qId);
+            const fb = document.getElementById(`logic-fb-${qId}`);
+            fb.classList.remove('hidden', 'bg-emerald-50', 'text-emerald-800', 'bg-red-50', 'text-red-800');
+
+            if (choice === q.correct) {
+                fb.classList.add('bg-emerald-50', 'text-emerald-800', 'border', 'border-emerald-200');
+                fb.innerHTML = `<i class="fa-solid fa-circle-check text-emerald-600 mr-1"></i> <b>Spot on!</b> ${q.explanation}`;
+            } else {
+                fb.classList.add('bg-red-50', 'text-red-800', 'border', 'border-red-200');
+                fb.innerHTML = `<i class="fa-solid fa-circle-xmark text-red-600 mr-1"></i> <b>Not quite!</b> ${q.explanation}`;
+            }
+        }
+
+        // Render Tone Softener
+        function renderSoftener() {
+            const container = document.getElementById('softener-container');
+            container.innerHTML = softenerQuestions.map((s, idx) => `
+                <div class="p-4 rounded-xl border border-beigeBorder bg-lightHighlight/30 space-y-2">
+                    <p class="text-xs font-bold text-red-700">${s.original}</p>
+                    <p class="text-xs text-emerald-800 bg-white p-3 rounded-lg border border-beigeBorder">${s.softened}</p>
+                    <p class="text-[11px] text-gray-500 italic"><i class="fa-solid fa-info-circle mr-1"></i> Native rule: ${s.rule}</p>
+                </div>
+            `).join('');
+        }
+
+        // Local Storage Note Persistence
+        function saveNote(sectionId) {
+            const content = document.getElementById(`note-${sectionId}`).value;
+            localStorage.setItem(`grammar_note_${sectionId}`, content);
+        }
+
+        function loadNotes() {
+            ['section-1', 'section-2', 'section-3', 'section-4', 'section-5'].forEach(sId => {
+                const saved = localStorage.getItem(`grammar_note_${sId}`);
+                if (saved) {
+                    const el = document.getElementById(`note-${sId}`);
+                    if (el) el.value = saved;
+                }
+            });
+        }
+
+        function renderNotesHub() {
+            const container = document.getElementById('consolidated-notes-list');
+            const sections = [
+                { id: 'section-1', title: '1. Ability (Physical & Mental Capacity)' },
+                { id: 'section-2', title: '2. Other Uses of Can (Occasional Behavior & Permission)' },
+                { id: 'section-3', title: '3. Possibility & Degree of Certainty' },
+                { id: 'section-4', title: '4. Expressing Possibility & Opinions in Written Texts' },
+                { id: 'section-5', title: '5. Alternatives to Modals' }
+            ];
+
+            container.innerHTML = sections.map(s => {
+                const noteText = localStorage.getItem(`grammar_note_${s.id}`) || '';
+                return `
+                    <div class="p-4 rounded-xl border border-beigeBorder bg-lightHighlight/30 space-y-2">
+                        <h4 class="text-xs font-bold text-accentIndigo uppercase tracking-wider">${s.title}</h4>
+                        ${noteText ? `
+                            <p class="text-xs md:text-sm text-gray-800 bg-white p-3 rounded-lg border border-beigeBorder whitespace-pre-wrap font-sans">${noteText}</p>
+                        ` : `
+                            <p class="text-xs text-gray-400 italic">No notes written for this section yet. Write something in the Visual Study Deck tab!</p>
+                        `}
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function clearAllNotes() {
+            if (confirm("Are you sure you want to reset all your personal notes?")) {
+                ['section-1', 'section-2', 'section-3', 'section-4', 'section-5'].forEach(sId => {
+                    localStorage.removeItem(`grammar_note_${sId}`);
+                    const el = document.getElementById(`note-${sId}`);
+                    if (el) el.value = '';
+                });
+                renderNotesHub();
+            }
+        }
+    </script>
+</body>
+</html>
